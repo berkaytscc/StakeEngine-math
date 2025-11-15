@@ -1,0 +1,3 @@
+# Ignore game library directories (generated assets per game)
+/games/**/library/
+/games/**/library/**

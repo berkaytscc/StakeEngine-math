@@ -1,0 +1,16 @@
+num_show_pigs = 200
+num_pigs_per_fence = 2000
+min_mean_to_median = 1.0
+max_mean_to_median = 10.0
+pmb_rtp = 1.0
+simulation_trials = 500
+test_spins = [ 20, 50,]
+test_spins_weights = [ 0.5, 0.5,]
+score_type = "rtp"
+max_trial_dist = 15
+game_name = "0_0_xmas"
+path_to_games = "../games/"
+run_1000_batch = false
+bet_type = "freespins"
+threads_for_fence_construction = 8
+threads_for_show_construction = 8
